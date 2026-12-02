@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f6f7f9">
+  <title>Jobr | Job discovery</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./jobs.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <svg class="sprites" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="brand" viewBox="0 0 24 24"><path d="M5 7h14v11H5zM9 7V4h6v3M5 11l7 3 7-3"/></symbol>
+    <symbol id="cards" viewBox="0 0 24 24"><rect x="4" y="6" width="13" height="15" rx="2"/><path d="m9 3 9-1a2 2 0 0 1 2 2l1 12M8 11h5m-5 4h5"/></symbol>
+    <symbol id="bookmark" viewBox="0 0 24 24"><path d="M6 4h12v16l-6-4-6 4z"/></symbol>
+    <symbol id="clipboard" viewBox="0 0 24 24"><path d="M8 5H5v16h14V5h-3M9 12h6m-6 4h6"/><rect x="8" y="3" width="8" height="5" rx="1"/></symbol>
+    <symbol id="user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21v-2a5 5 0 0 1 5-5h6a5 5 0 0 1 5 5v2"/></symbol>
+    <symbol id="filter" viewBox="0 0 24 24"><path d="M3 7h7m4 0h7M3 17h11m4 0h3"/><circle cx="12" cy="7" r="2"/><circle cx="16" cy="17" r="2"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M19 10c0 5-7 10-7 10S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2"/></symbol>
+    <symbol id="cash" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/></symbol>
+    <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="x" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="chevron" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+    <symbol id="file" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v5h4m-9 5h6m-6 4h6"/></symbol>
+  </svg>
+
+  <div class="app">
+    <header class="top">
+      <a class="brand" href="./index.html" aria-label="Jobr home"><svg aria-hidden="true"><use href="#brand"/></svg>Jobr</a>
+    </header>
+    <main id="main"></main>
+    <nav class="nav" aria-label="Main navigation">
+      <button type="button" data-tab="discover"><svg aria-hidden="true"><use href="#cards"/></svg>Discover</button>
+      <button type="button" data-tab="saved"><svg aria-hidden="true"><use href="#bookmark"/></svg>Saved</button>
+      <button type="button" data-tab="applications"><svg aria-hidden="true"><use href="#clipboard"/></svg>Applications</button>
+      <button type="button" data-tab="profile"><svg aria-hidden="true"><use href="#user"/></svg>Profile</button>
+    </nav>
+    <dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+    <div id="notice" class="notice" role="status"></div>
+  </div>
+</body>
+</html>
